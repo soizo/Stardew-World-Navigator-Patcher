@@ -1,0 +1,13 @@
+# macOS and Python local artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local tooling
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editor settings
+.idea/
+.vscode/
